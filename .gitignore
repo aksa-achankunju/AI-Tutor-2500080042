@@ -1,0 +1,27 @@
+# Existing local project files
+project.txt
+.vscode/
+
+# Environment and secrets
+.env
+.env.*
+
+# Python generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Downloaded Hugging Face model cache
+backend/models/huggingface/
+
+# Local ChromaDB persistence
+backend/chroma_db/
+
+# Uploaded RAG documents (keep source documents outside Git)
+backend/ragdocuments/
+
+# Runtime logs and OS files
+*.log
+.DS_Store
